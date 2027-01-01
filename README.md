@@ -69,4 +69,12 @@ Solving the Striver's DSA Sheet with consistent daily uploads. Tracking my probl
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/brinda410/dsa-a2z-tracker/tree/master/0509-fibonacci-number) |
+## Binary Search
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/brinda410/dsa-a2z-tracker/tree/master/0278-first-bad-version) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/brinda410/dsa-a2z-tracker/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
